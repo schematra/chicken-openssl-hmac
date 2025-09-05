@@ -1,0 +1,7 @@
+.DS_Store
+*.so
+*.o
+*.install.sh
+*.build.sh
+*.import.scm
+*.link
